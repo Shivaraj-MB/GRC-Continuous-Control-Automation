@@ -48,5 +48,5 @@ To demonstrate how traditional TPRM can transition toward Continuous Control Mon
 * **GitHub Profile:** [Shivaraj-MB](https://github.com/Shivaraj-MB)
 * **LinkedIn:** [Shivaraj M B](https://www.linkedin.com/in/shivaraj-basavanagoudar/)
 * **Location:** Bengaluru, India *(Available immediately for Full-Time & C2H roles across IT GRC, TPRM, GRC Automation, and Vendor Governance)*
-  ...
+  
 
