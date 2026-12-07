@@ -1,7 +1,7 @@
 # GRC-Continuous-Control-Automation
 
 **Author:** Shivaraj M. B. | Third-Party Risk Management (TPRM), IT GRC & Compliance Automation  
-**Project Type:** Completed MCA Cyber Security Capstone PoC *(Grade: A+, JAIN University, 2026)* — evolved conceptually from a 2nd-place internal Hackathon AI VRA prototype.
+**Project Type:** Completed MCA Cyber Security Capstone PoC *(Grade: A+, JAIN University, 2026)*
 
 > **Synthetic Data & Scope Notice:** This repository publishes the **system architecture blueprint, normalized data schema ([`data_schema.md`](./data_schema.md)), Human-in-the-Loop governance model ([`hitl_governance.md`](./hitl_governance.md)), and executive Power BI dashboard outputs** for a personal academic proof-of-concept built on **100% synthetic data** (30 synthetic multi-framework audit PDFs across 20 fictional vendors spanning 2025–2026). No current or former employer data, code, or intellectual property is used or referenced. Technical architecture and implementation walkthroughs are available on request during interviews.
 > 
