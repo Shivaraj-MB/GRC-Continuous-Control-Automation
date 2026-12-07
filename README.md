@@ -40,7 +40,7 @@ To demonstrate how traditional TPRM can transition toward Continuous Control Mon
 * [`README.md`](./README.md) — Executive overview, 4-tier architecture, regulatory mapping, and dashboard outputs.
 * [`data_schema.md`](./data_schema.md) — Abstract input/output data model used to normalize extracted control evidence for idempotent upserts.
 * [`hitl_governance.md`](./hitl_governance.md) — Human-in-the-Loop (HITL) exception registry workflow and auditor override trail specification.
-* [`LICENSE`](./LICENSE) — LICENSE — All Rights Reserved (Proprietary Notice).
+* [`LICENSE`](./LICENSE) — All Rights Reserved (Proprietary Notice).
 
 ---
 
